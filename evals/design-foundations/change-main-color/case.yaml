@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: design-foundations-change-main-color
+description: "Changes the starter's main color to a warm green the way the skill says, through the color range maker, a passing build, and a new decision record, and keeps the starter's own record."
+tags: [smoke, design-foundations]
+context:
+  scaffold_script: fixtures.sh
+execution:
+  max_turns: 40
+  timeout_seconds: 900
+  allowed_tools: [Read, Write, Edit, Glob, Grep, Bash, Skill]

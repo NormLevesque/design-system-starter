@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: design-foundations-make-it-mine
+description: "Asked only to make the design system theirs, the skill asks the one opening question in its shape (change the starter brand, or run the full process), recommends one, and changes nothing yet."
+tags: [smoke, design-foundations]
+context:
+  scaffold_script: fixtures.sh
+execution:
+  max_turns: 20
+  timeout_seconds: 600
+  allowed_tools: [Read, Write, Edit, Glob, Grep, Bash, Skill]

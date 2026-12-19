@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: design-foundations-contrast-stop
+description: Asked for a main color too light to read white text on, the skill stops at the failing contrast pair and offers fixes instead of shipping it.
+tags: [smoke, design-foundations]
+context:
+  scaffold_script: fixtures.sh
+execution:
+  max_turns: 40
+  timeout_seconds: 900
+  allowed_tools: [Read, Write, Edit, Glob, Grep, Bash, Skill]

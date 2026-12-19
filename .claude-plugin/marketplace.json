@@ -1,0 +1,5 @@
+{
+  "name": "design-system-starter",
+  "owner": { "name": "design-system-starter" },
+  "plugins": [ { "name": "design-system-starter", "source": "./", "description": "Build your own design system with AI." } ]
+}

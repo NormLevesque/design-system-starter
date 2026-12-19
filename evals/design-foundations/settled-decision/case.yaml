@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: design-foundations-settled-decision
+description: A later change to the accent leaves Sam's earlier main color decision and its value alone, and numbers the new record after it.
+tags: [smoke, design-foundations]
+context:
+  scaffold_script: fixtures.sh
+execution:
+  max_turns: 40
+  timeout_seconds: 900
+  allowed_tools: [Read, Write, Edit, Glob, Grep, Bash, Skill]

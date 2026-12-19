@@ -1,0 +1,14 @@
+{
+  "name": "design-system-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Build your own design system with AI: a design lead, a step-by-step skill, decision records, tokens and a contrast check.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "style-dictionary": "^5"
+  }
+}

@@ -2,6 +2,8 @@
 
 ## 0.1.0 (2026-12-19)
 
+- Releases run one gate, `scripts/gate.py` (settings in `gate.json`): tests and the privacy check, then every eval case three times with the agent under test on Sonnet and Sonnet judges. Fixtures run in a temporary folder first, so a broken fixture fails before anything is spent. A usage limit or sign-in problem stops the release as `RELEASE INFRA` instead of failing it, and a case that passed on the same files isn't run again. `--dry` shows what would run; `--publish-only` no longer reruns the evals. Pull requests run the same gate without the evals. The gate won't run below three runs or with Haiku, fails when an existing eval check changes without a changelog line about it, and fails when a new skill has no eval case.
+- Evals: every check that judged several things at once is now one check per thing, and anything a pattern can check (a number, a word, a length, a name that must not appear) is a regex check. Judges run on Sonnet instead of the tool's default, Haiku, which passed and failed the same work in the same run. The checks were wrong to be bundled, not the skills; no requirement was dropped.
 - Design foundations: make the starter brand yours one decision at a time, or run the full process from a brief, with examples and a recommended pick for every question.
 - A design lead agent for direction, critique and the hard calls.
 - Tidepool, a made-up starter brand that builds and passes contrast out of the box.

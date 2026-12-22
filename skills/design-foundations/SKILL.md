@@ -21,7 +21,7 @@ Turns open design choices into decisions a person can make well, one at a time, 
    - Add `.build/` and `node_modules/` to `.gitignore` if they aren't there.
    Then run `npm install` and the build once, so they can open `dist/preview.html` and see the starter brand.
 2. Read `DESIGN.md`, every file in `decisions/`, and `design-brief.md` and `principles.md` if they exist. Never redo a settled decision unless they ask.
-3. Ask one question, with the starter brand's preview as the sample: **(a) make the starter brand theirs,** changing only what they want, or **(b) run the full process** from a brief, the way a design team would. Recommend (a) when they want something working today, (b) when the design system is the work itself.
+3. Ask one question, with the starter brand's preview as the sample: **(a) make the starter brand theirs,** changing only what they want, or **(b) run the full process** from a brief, the way a design team would. Use the question shape below, and end it with your pick on one line: `My pick: (a), because ...` when they want something working today, (b) when the design system is the work itself. That choice is the only question in the message: don't ask what to change yet. If they've already said which path and what to change, skip this question.
 
 ## Path (a): make the starter brand theirs
 
@@ -34,8 +34,10 @@ Turns open design choices into decisions a person can make well, one at a time, 
    - A font, space step or motion: change the value in `tokens/primitives.tokens.json`.
    - Corners: add a new step to `radius` in `tokens/primitives.tokens.json` named for its value (`radius.12`) and point `shape.radius` in `tokens/semantic.tokens.json` at it, so a token's name never lies about its value.
    - Change `tokens/semantic.tokens.json` otherwise only when a role should point at a different step.
-5. Run the build (`npm run build`, or `npm run build:design` if that's the name you used). It prints each failing pair and stops before `dist/` changes, so apps keep the last version that passed. On a failure, put back the copy from step 3, run the build again, then show which pairs failed and offer two fixes as a new question (a darker step for text, dark text on the light color, or keeping the color as an accent). Never leave a failing change in place.
-6. Write a decision record for each pick, then show the new preview.
+5. Run the build (`npm run build`, or `npm run build:design` if that's the name you used). It prints each failing pair and stops before `dist/` changes, so apps keep the last version that passed. On a failure, put back the copy from step 3, run the build again, then (unless they said to use your pick; see below) show which pairs failed and offer two fixes as a new question (a darker step for text, dark text on the light color, or keeping the color as an accent). Never leave a failing change in place.
+6. Write a decision record for each pick as a new file with your file tools (not by copying `TEMPLATE.md` with a shell command), then show the new preview. This holds when they answered up front too.
+
+**When they say to use your pick** and not show options: choose the value yourself, apply it, build, and write its record without asking. If your first choice fails contrast, put back the copy, choose the closest value that passes, apply that instead, and say what you changed and why.
 
 ## Path (b): the full process
 

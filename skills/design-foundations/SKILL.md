@@ -35,7 +35,7 @@ Turns open design choices into decisions a person can make well, one at a time, 
    - Corners: add a new step to `radius` in `tokens/primitives.tokens.json` named for its value (`radius.12`) and point `shape.radius` in `tokens/semantic.tokens.json` at it, so a token's name never lies about its value.
    - Change `tokens/semantic.tokens.json` otherwise only when a role should point at a different step.
 5. Run the build (`npm run build`, or `npm run build:design` if that's the name you used). It prints each failing pair and stops before `dist/` changes, so apps keep the last version that passed. On a failure, put back the copy from step 3, run the build again, then (unless they left the value to you; see below) show which pairs failed and offer two fixes as a new question (a darker step for text, dark text on the light color, or keeping the color as an accent). Never leave a failing change in place.
-6. Write a decision record for each pick as a new file with your file tools (not by copying `TEMPLATE.md` with a shell command), then show the new preview. This holds when they answered up front too.
+6. Write a decision record for each pick as a new file with the Write tool, never through the shell (no `cp`, no `cat >`), then show the new preview and say the build passed the contrast check. This holds when they answered up front too.
 
 **When they leave the value to you** ("use your pick," no options): choose it yourself, apply it, build, and write its record before you reply, without asking. The change isn't done until its record exists. If your first choice fails contrast, put back the copy, choose the closest value that passes, apply that instead, and say what you changed and why.
 

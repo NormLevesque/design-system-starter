@@ -8,7 +8,7 @@ metadata:
 
 # Design foundations
 
-`<kit>` below means the kit's own folder: `${CLAUDE_PLUGIN_ROOT}` when that's set, otherwise the folder two levels above this SKILL.md. Work in the folder that holds their `tokens/` and `decisions/`.
+`<kit>` below means the kit's own folder: `${CLAUDE_PLUGIN_ROOT}` when that's set, otherwise the folder two levels above this SKILL.md. Work in the folder that holds their `tokens/` and `decisions/`. Every file you change, run or write is in that working folder, by its relative path (`scripts/make-scales.py`, `tokens/...`, `decisions/...`). `<kit>` is read-only: copy from it, never edit or run scripts there. If a write is refused, check that you're in the working folder before anything else.
 
 Turns open design choices into decisions a person can make well, one at a time, with examples, and saves each one where code and design tools can both read it. The `design-lead` agent brings the judgment; this skill is the procedure.
 
@@ -21,7 +21,7 @@ Turns open design choices into decisions a person can make well, one at a time, 
    - Add `.build/` and `node_modules/` to `.gitignore` if they aren't there.
    Then run `npm install` and the build once, so they can open `dist/preview.html` and see the starter brand.
 2. Read `DESIGN.md`, every file in `decisions/`, and `design-brief.md` and `principles.md` if they exist. Never redo a settled decision unless they ask.
-3. Ask one question, with the starter brand's preview as the sample: **(a) make the starter brand theirs,** changing only what they want, or **(b) run the full process** from a brief, the way a design team would. Use the question shape below, and end it with your pick on one line: `My pick: (a), because ...` when they want something working today, (b) when the design system is the work itself. That choice is the only question in the message: don't ask what to change yet. If they've already said which path and what to change, skip this question.
+3. Ask one question, with the starter brand's preview as the sample: **(a) make the starter brand theirs,** changing only what they want, or **(b) run the full process** from a brief, the way a design team would. Use the question shape below, and end it with your pick on one line: `My pick: (a), because ...` when they want something working today, (b) when the design system is the work itself. That choice is the only question in the message, and the pick line is its last line: nothing after it, and don't ask what to change yet. If they've already said which path and what to change, skip this question.
 
 ## Path (a): make the starter brand theirs
 

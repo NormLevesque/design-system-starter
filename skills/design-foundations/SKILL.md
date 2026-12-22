@@ -34,10 +34,12 @@ Turns open design choices into decisions a person can make well, one at a time, 
    - A font, space step or motion: change the value in `tokens/primitives.tokens.json`.
    - Corners: add a new step to `radius` in `tokens/primitives.tokens.json` named for its value (`radius.12`) and point `shape.radius` in `tokens/semantic.tokens.json` at it, so a token's name never lies about its value.
    - Change `tokens/semantic.tokens.json` otherwise only when a role should point at a different step.
-5. Run the build (`npm run build`, or `npm run build:design` if that's the name you used). It prints each failing pair and stops before `dist/` changes, so apps keep the last version that passed. On a failure, put back the copy from step 3, run the build again, then (unless they said to use your pick; see below) show which pairs failed and offer two fixes as a new question (a darker step for text, dark text on the light color, or keeping the color as an accent). Never leave a failing change in place.
+5. Run the build (`npm run build`, or `npm run build:design` if that's the name you used). It prints each failing pair and stops before `dist/` changes, so apps keep the last version that passed. On a failure, put back the copy from step 3, run the build again, then (unless they left the value to you; see below) show which pairs failed and offer two fixes as a new question (a darker step for text, dark text on the light color, or keeping the color as an accent). Never leave a failing change in place.
 6. Write a decision record for each pick as a new file with your file tools (not by copying `TEMPLATE.md` with a shell command), then show the new preview. This holds when they answered up front too.
 
-**When they say to use your pick** and not show options: choose the value yourself, apply it, build, and write its record without asking. If your first choice fails contrast, put back the copy, choose the closest value that passes, apply that instead, and say what you changed and why.
+**When they leave the value to you** ("use your pick," no options): choose it yourself, apply it, build, and write its record before you reply, without asking. The change isn't done until its record exists. If your first choice fails contrast, put back the copy, choose the closest value that passes, apply that instead, and say what you changed and why.
+
+**When they name an exact value** (a hex code, a font), even with "just do it": that value is theirs, so never swap in a different one. If it fails contrast, put everything back as step 5 says, tell them it wasn't applied, which pairs failed (buttons, button text, links), and offer the fixes as a question.
 
 ## Path (b): the full process
 
